@@ -9,8 +9,8 @@ const config: Config = {
   tagline:
     'Offline-first, open-source invoicing for freelancers and small businesses who want full control of their data.',
   favicon: 'img/icon.png',
-  url: 'https://piratuks.github.io',
-  baseUrl: '/invoice-builder/',
+  url: 'https://djn235.github.io',
+  baseUrl: '/invoice-builder-DZ/',
   stylesheets: [
     'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Roboto:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap',
     'https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap'
@@ -25,8 +25,8 @@ const config: Config = {
     hooks: { onBrokenMarkdownLinks: 'throw', onBrokenMarkdownImages: 'throw' }
   },
   customFields: { repositoryUrl },
-  organizationName: 'piratuks',
-  projectName: 'Invoice Builder',
+  organizationName: 'djn235',
+  projectName: 'invoice-builder-DZ',
   themes: [
     [
       '@easyops-cn/docusaurus-search-local',
